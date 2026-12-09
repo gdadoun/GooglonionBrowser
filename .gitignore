@@ -1,0 +1,24 @@
+# Local configuration and secrets
+local.properties
+secrets.properties
+*.jks
+*.keystore
+
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+
+# Build outputs
+build/
+**/build/
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+
+# Backups and temporary files
+backups/
+*.tmp
+*~
